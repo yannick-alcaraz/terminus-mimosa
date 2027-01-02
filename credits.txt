@@ -1,0 +1,31 @@
+# Crédits et licences
+
+Tout le contenu tiers est libre et gratuit. Les musiques et les tirs **imposent un crédit** : à garder dans toute version distribuée.
+
+## Musiques, CC BY 4.0 (crédit obligatoire)
+Licence : http://creativecommons.org/licenses/by/4.0/ . Titres convertis et ramenés à un volume commun.
+
+- **Kevin MacLeod**, https://incompetech.com : « Gathering Darkness », « Lightless Dawn », « Long note Four », « Oppressive Gloom », « Ossuary 1 », « Ossuary 5 », « The Dread », « Unseen Horrors », « Volatile Reaction »
+
+## Armes à feu, CC BY 3.0 (crédit obligatoire)
+Enregistrements de **Vincent Sevedge** (© 2009), licence http://creativecommons.org/licenses/by/3.0/ . Découpés, mélangés à des graves et à une traîne synthétisées (`tools/build_sombre.py`).
+
+## Personnages et animations
+- Corps, visages, coiffures, vêtements : **MakeHuman** (ressources système et paquets `_cc0`), CC0, assemblés avec l'extension Blender MPFB 2. Casque de moto de **culturalibre**, CC0. Couvre-chefs, gilets, barbes, tabliers et sacs : modelés pour ce jeu par script.
+- Animations : **Quaternius**, Universal Animation Library 1 et 2 (Standard), CC0, transposées sur nos squelettes.
+
+## Décors, matières, ciel
+- Façades, boutiques, portail, wagon, tram, triporteur, armes, tourelle, supérette, dépôt : modelés pour ce jeu (`tools/make_world.py`).
+- Mobilier (40 objets), textures (18) et ciel `venice_sunset` : **Poly Haven**, https://polyhaven.com , CC0.
+
+## Bruitages et ambiances, CC0
+- Impacts, cœur, sirène, décharge, cris des hurleurs et des brutes : fabriqués pour ce jeu (`tools/build_sombre.py`), en partie à partir des sons ci-dessous.
+- **Joseph Sardin**, https://bigsoundbank.com
+- **artisticdude** (zombies), **rubberduck** (bois et métal), via https://opengameart.org
+- **Kenney**, https://kenney.nl (interface)
+
+## Polices, SIL Open Font License
+Bricolage Grotesque (Mathieu Triay) et Saira Stencil One (Omnibus-Type).
+
+## Moteur
+Godot Engine 4.8, licence MIT, https://godotengine.org/license
